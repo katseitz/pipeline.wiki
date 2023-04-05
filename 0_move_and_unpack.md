@@ -1,4 +1,4 @@
-There are three scripts in this folder. 
+# There are three scripts in this folder. 
 
 `0_fresh_start`: deletes everything in the `~/dicoms/uncompressed/` folder to allow for a fresh start while preprocessing. 
 
