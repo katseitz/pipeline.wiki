@@ -1,5 +1,5 @@
 # General purpose
-This folder allows us to take an unzipped directory of dicoms and convert them into bids format. We scripted this ourselves because bidskit was failing for scans from the UGA GE scanner. It also provided us with more flexibility to manage anomalies. 
+This folder allows us to take an unzipped directory of dicoms and convert them into bids format. Bids formatting is critical for moving forward on other preprocessing steps, as other packages expect bids formatting. We scripted this ourselves because bidskit was failing for scans from the UGA GE scanner. It also provided us with more flexibility to manage anomalies. 
 
 # 1_dic_to_nifti.sh
 Creates `/projects/b1108/studies/transitions2/data/raw/neuroimaging/bids/sub-$SUB/ses-1` folder, and then call dicom to bids conversion on each dicom subfolder in `projects/b1108/studies/transitions2/data/raw/neuroimaging/dicoms/uncompressed/$SUB`. Note that we have to traverse to levels deep on the dicom to nifti call because in the uncompressed folder, the directory structure is `tXXXX/txxxx/SCAN/DICOMS` or `tXXXX/exxxx/SCAN/DICOMS`
