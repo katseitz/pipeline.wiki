@@ -1,5 +1,5 @@
 # General purpose:
-Take zipped or tarred dicoms and get them in the format for 1_dicom_to_bids. 
+Take zipped or tarred dicoms and get them in the unzipped and into a folder named with thheir participant ID, which is the format for 1_dicom_to_bids. 
 
 # 0_fresh_start.sh
 deletes everything in the `~/dicoms/uncompressed/` folder to allow for a fresh start while preprocessing. 
