@@ -7,7 +7,7 @@ Creates `/projects/b1108/studies/transitions2/data/raw/neuroimaging/bids/sub-$SU
 # 2_nifti_to_bids_naming.py 
 For a single participant, renames scans in `/projects/b1108/studies/transitions2/data/raw/neuroimaging/bids/sub-$SUB/ses-1` to conform with bids naming, and then moves them to the proper folder (anat, fmap, or func). It also adds the intended for field to all functional scans, as per bids conventions. 
 
-3_deface.sh
+# 3_deface.sh
 Calls pydeface on the anatomical .nii.gz for a single sub, and then copies the defaced image over the non-defaced T1W. 
 
 # 4_add_intended_for.py 
