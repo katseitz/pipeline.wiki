@@ -11,25 +11,26 @@ The data preprocessing pipeline is broken up into steps:
 
 Directory format
 
-../b1108/studies/transitions2
-├── scripts                
-└── data
-│   ├── raw/neuroimaging 
-│   │   ├── bids
-│   │   │   ├── sub-t1001
-│   │   │   ├── sub-t1002
-│   │   │   ├── sub-t1003
-│   │   │   └── ... 
-│   │   └── dicoms
-│   │   │   ├── compressed
-│   │   │   │   ├── t1101.zip
-│   │   │   │   ├── t1102.zip
-│   │   │   │   └── ... 
-│   │   │   └── uncompressed
-│   │   │   │   ├── t1101/t1101/scan folders
-│   │   │   │   ├── t1102/e1243/scan folders
-│   │   │   │   └── ...        
-│   ├── processed/neuroimaging 
-│   │   │   ├── fmriprep output
-│   │   │   └── mriqc output                    
-│   └── ...       
+`../b1108/studies/transitions2`
+
+`├── scripts`
+`└── data`
+`│   ├── raw/neuroimaging `
+`│   │   ├── bids`
+`│   │   │   ├── sub-t1001`
+`│   │   │   ├── sub-t1002`
+`│   │   │   ├── sub-t1003`
+`│   │   │   └── ... `
+`│   │   └── dicoms`
+`│   │   │   ├── compressed`
+`│   │   │   │   ├── t1101.zip`
+`│   │   │   │   ├── t1102.zip`
+`│   │   │   │   └── ... `
+`│   │   │   └── uncompressed`
+`│   │   │   │   ├── t1101/t1101/scan folders`
+`│   │   │   │   ├── t1102/e1243/scan folders`
+`│   │   │   │   └── ...        `
+`│   ├── processed/neuroimaging `
+`│   │   │   ├── fmriprep output`
+`│   │   │   └── mriqc output                    `
+`│   └── ...       `
