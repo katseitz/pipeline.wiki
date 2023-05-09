@@ -12,8 +12,11 @@ The data preprocessing pipeline is broken up into steps:
 Directory format
 
 `../b1108/studies/transitions2
+
 ├── scripts
+
 └── data
+
 │   ├── raw/neuroimaging 
 │   │   ├── bids
 │   │   │   ├── sub-t1001
@@ -31,5 +34,5 @@ Directory format
 │   │   │   │   └── ...        
 │   ├── processed/neuroimaging 
 │   │   │   ├── fmriprep output
-│   │   │   └── mriqc output                    `
+│   │   │   └── mriqc output
 │   └── ... `
