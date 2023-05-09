@@ -6,3 +6,30 @@ The data preprocessing pipeline is broken up into steps:
 1. converting the dicoms into bids format,
 2. quality checking the data, and
 3. beginning first level models.
+
+
+
+Directory format
+
+../b1108/studies/transitions2
+├── scripts                
+└── data
+│   ├── raw/neuroimaging 
+│   │   ├── bids
+│   │   │   ├── sub-t1001
+│   │   │   ├── sub-t1002
+│   │   │   ├── sub-t1003
+│   │   │   └── ... 
+│   │   └── dicoms
+│   │   │   ├── compressed
+│   │   │   │   ├── t1101.zip
+│   │   │   │   ├── t1102.zip
+│   │   │   │   └── ... 
+│   │   │   └── uncompressed
+│   │   │   │   ├── t1101/t1101/scan folders
+│   │   │   │   ├── t1102/e1243/scan folders
+│   │   │   │   └── ...        
+│   ├── processed/neuroimaging 
+│   │   │   ├── fmriprep output
+│   │   │   └── mriqc output                    
+│   └── ...       
