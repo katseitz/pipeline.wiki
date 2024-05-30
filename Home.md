@@ -1,4 +1,4 @@
-Welcome to the pipeline wiki! This is the base pipeline that Kat has been using for converting data to bids, preprocessing and processing MRI data. These scripts were used for transitions data, and versions exist for RADAR and Foundations, as well.  On the left, you will see tabs that map onto the folders in the scripts repository. 
+Welcome to the pipeline wiki! This is the base pipeline that I (Kat) have been using for converting data to bids, preprocessing and processing MRI data. These scripts were used for transitions data, and versions exist for RADAR and Foundations, as well.  On the left, you will see tabs that map onto the folders in the scripts repository. 
 
 The data preprocessing pipeline is broken up into steps:
 
