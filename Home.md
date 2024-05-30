@@ -1,17 +1,17 @@
-Welcome to the pipeline wiki! This is the base pipeline that Kat is working on building for transitions data. It will be lifted and shifted for foundations and RADAR. We ended up programming a pipeline to streamline the preprocessing of HARP and remove the guesswork on why open-source BIDS-formatting packages were failing. On the left, you will see tabs that map onto the folders in the code repository. 
+Welcome to the pipeline wiki! This is the base pipeline that Kat has been using for converting data to bids, preprocessing and processing MRI data. These scripts were used for transitions data, and versions exist for RADAR and Foundations, as well.  On the left, you will see tabs that map onto the folders in the scripts repository. 
 
 The data preprocessing pipeline is broken up into steps:
 
-0. loading in data and getting it into a readable format,
 1. converting the dicoms into bids format,
-2. quality checking the data, and
-3. beginning first level models.
+2. quality checking and preprocess the data using fmriprep, and
+3. process the data depending on research question.
 
 
 
 Directory format
 
-`../b1108/studies/transitions2
+```bash
+../b1108/studies/transitions
 
 ├── scripts
 
@@ -22,17 +22,15 @@ Directory format
 │   │   │   ├── sub-t1001
 │   │   │   ├── sub-t1002
 │   │   │   ├── sub-t1003
-│   │   │   └── ... 
-│   │   └── dicoms
-│   │   │   ├── compressed
-│   │   │   │   ├── t1101.zip
-│   │   │   │   ├── t1102.zip
-│   │   │   │   └── ... 
-│   │   │   └── uncompressed
-│   │   │   │   ├── t1101/t1101/scan folders
-│   │   │   │   ├── t1102/e1243/scan folders
-│   │   │   │   └── ...        
-│   ├── processed/neuroimaging 
+│   │   │   └── ...         
+│   ├── preprocessed/neuroimaging 
 │   │   │   ├── fmriprep output
-│   │   │   └── mriqc output
-│   └── ... `
+│   │   │   ├── freesurfer output
+│   │   │   ├── mriqc output
+│   │   │   └── work directory
+│   └── ... 
+│   ├── processed/neuroimaging 
+│   │   │   ├── AIB network output
+│   │   │   └── MID contrast output
+│   └── ... ```
+```
