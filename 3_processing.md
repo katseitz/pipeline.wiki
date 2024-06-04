@@ -1,5 +1,5 @@
 # `AIB_rest`
-Finishes processing the resting state fMRI data and extracts AIB (and other) networks. Motion is managed 
+Finishes processing the resting state fMRI data and extracts AIB (and other) networks. Motion is managed by censoring frames were [ffd](https://www.sciencedirect.com/science/article/pii/S1053811920303529) exceeds .1. 
 
 # `MID_standard`
 Finishes processing the MID data fMRI and extracts the below contrasts.
