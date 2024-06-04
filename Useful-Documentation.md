@@ -27,5 +27,7 @@
 ## External Help
 [Neurostars](https://neurostars.org/)
 
+[Andy's Brain Book](https://andysbrainbook.readthedocs.io/en/latest/)
+
 
 
