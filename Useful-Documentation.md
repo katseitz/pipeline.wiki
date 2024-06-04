@@ -1,6 +1,11 @@
 ## High Performance Compute Cluster
 [Quest and Slurm Jobs](https://services.northwestern.edu/TDClient/30/Portal/KB/ArticleDet?ID=505)
 
+[Visual Studio Download](https://visualstudio.microsoft.com/)
+
+[Visual Studio - SSH](https://code.visualstudio.com/docs/remote/ssh)
+
+
 ##  Bids Formatting
 [BIDS Documentation](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html)
 
