@@ -9,9 +9,9 @@
 ##  Bids Formatting
 [BIDS Documentation](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html)
 
-[IntendedFor Fieldmaps](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html#expressing-the-mr-protocol-intent-for-fieldmaps)
+[Format for IntendedFor for Fieldmaps](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html#expressing-the-mr-protocol-intent-for-fieldmaps)
 
-[Event .tsv files](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/task-events.html)
+[Format for Event .tsv files](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/task-events.html)
 
 [Bidskit](https://github.com/jmtyszka/bidskit)
 
