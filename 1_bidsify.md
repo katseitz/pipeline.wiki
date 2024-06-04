@@ -1,5 +1,5 @@
 # General purpose
-These scripts allow us to take raw dicom data and convert it to the bids format. **Please note, these scripts must be run locally on your computer as quest is not HIPPA compliant.** To do so, download this folder locally, and change file paths to reflect your local files paths. At the same directory structure as your 1_bidsify scripts folder, you must also have a bids folder and a dicoms folder with a compressed and uncompressed sub-folder.
+These scripts allow us to take raw dicom data and convert it to the bids format. **Please note, these scripts must be run locally on your computer as quest is not HIPPA compliant.** To do so, download this folder locally, and change file paths to reflect your local files paths. At the same directory level as your 1_bidsify scripts folder, you must also have a bids folder and a dicoms folder with a compressed and uncompressed sub-folder.
 
 # 0_unzip_dicoms.py
 Iterates through the `dicoms/compressed/` folder and unzips each set of zipped up dicoms and moves them into the `dicoms/uncompressed` folder. This script will error out if the participant_id in the dicom header does not match the participant ID in the zipped up dicom file name. This will also be noted by the unzipped participant folder being named `participant_id_TEMP`.
