@@ -1,8 +1,12 @@
 ## High Performance Compute Cluster
 [Quest and Slurm Jobs](https://services.northwestern.edu/TDClient/30/Portal/KB/ArticleDet?ID=505)
 
-##  Formatting
+##  Bids Formatting
 [BIDS Documentation](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html)
+
+[IntendedFor Fieldmaps](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/magnetic-resonance-imaging-data.html#expressing-the-mr-protocol-intent-for-fieldmaps)
+
+[Event .tsv files](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/task-events.html)
 
 [Bidskit](https://github.com/jmtyszka/bidskit)
 
